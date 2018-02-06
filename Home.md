@@ -14,20 +14,20 @@ Pour afficher les mises à jour en ligne, allez dans le composant
 **Attention, vérifiez la compatibilité de vos extensions avant
 d\'appliquer cette mise à jour !**
 
-::: {style="color: #646464; background-image: url('/images/typography/bloc_alert.png');"}
-**[IMPORTANT ! La mise à jour depuis 3.4.x ou 3.5 ou ultérieure ne peut
+**IMPORTANT ! La mise à jour depuis 3.4.x ou 3.5 ou ultérieure ne peut
 pas être faite à partir du gestionnaire
-d\'extensions.]{style="color: #ff0000;"}**\
+d\'extensions.**
+
 Vous devez mettre à jour via le composant de mise à jour de Joomla! ou
 manuellement 
 :::
 
-#### [Mise à jour à l\'aide du composant Joomla! Update]
+#### Mise à jour à l\'aide du composant Joomla! Update
 
 De préférence, mettez à jour votre installation Joomla! en utilisant le
 composant de mise à jour.
 
-#### [Mise à jour lorsque vous ne pouvez pas utiliser le composant Joomla! Update]
+#### Mise à jour lorsque vous ne pouvez pas utiliser le composant Joomla! Update
 
 Si vous ne pouvez pas mettre à jour votre installation Joomla! en
 utilisant le composant de mise à jour, en raison de limitations au
@@ -40,12 +40,6 @@ alors suivre ces étapes :
         /tmp (notez que le chemin d\'accès est défini sur l\'écran de
         configuration du backend de Joomla! - assurez-vous que le
         répertoire est le bon).
-        <div>
-
-         
-
-        </div>
-
         (NB : Cette méthode ne fonctionne que si le composant de mise à
         jour de Joomla détecte une nouvelle mise à jour. Il ne
         fonctionnera pas pour les autres paquets ou pour le paquet
