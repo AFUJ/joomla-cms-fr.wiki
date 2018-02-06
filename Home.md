@@ -81,6 +81,6 @@ alors suivre ces étapes :
         dans Système → Purger le cache et si des éléments s\'affichent,
         alors sélectionnez-les puis cliquez sur le bouton Supprimer.
 
-**Conseil : **faites toujours un essai en local avant de modifier votre
+**Conseil :** faites toujours un essai en local avant de modifier votre
 site en ligne !
 
