@@ -1,4 +1,4 @@
-
+# MISE À JOUR DE JOOMLA!
 
 Si votre serveur le permet, effectuez la mise à jour de Joomla et du
 pack de langue FR directement en ligne par le système de mise à jour de
@@ -6,8 +6,8 @@ Joomla et celui des extensions. L\'installation de ce pack de mise à
 jour ne désactive pas l\'alerte de mise à jour du pack de langue que
 vous devriez également installer.
 
-**Mise à jour en ligne\
-**Pour afficher les mises à jour en ligne, allez dans le composant
+####  Mise à jour en ligne
+Pour afficher les mises à jour en ligne, allez dans le composant
 \"Mise à jour de Joomla!\" -\> \"Paramètres\", et adaptez la valeur
 \"Serveur de mise à jour\"
 
@@ -22,12 +22,12 @@ Vous devez mettre à jour via le composant de mise à jour de Joomla! ou
 manuellement 
 :::
 
-#### [Mise à jour à l\'aide du composant Joomla! Update]{#Mise_.C3.A0_jour_.C3.A0_l.27aide_du_composant_Joomla.21_Update} {#mise-à-jour-à-laide-du-composant-joomla-update style="padding: 0px; font-size: 16.8px; line-height: 20.16px; color: #646464;"}
+#### [Mise à jour à l\'aide du composant Joomla! Update]
 
 De préférence, mettez à jour votre installation Joomla! en utilisant le
 composant de mise à jour.
 
-#### [Mise à jour lorsque vous ne pouvez pas utiliser le composant Joomla! Update]{#Mise_.C3.A0_jour_lorsque_vous_ne_pouvez_pas_utiliser_le_composant_Joomla.21_Update} {#mise-à-jour-lorsque-vous-ne-pouvez-pas-utiliser-le-composant-joomla-update style="padding: 0px; font-size: 16.8px; line-height: 20.16px; color: #646464;"}
+#### [Mise à jour lorsque vous ne pouvez pas utiliser le composant Joomla! Update]
 
 Si vous ne pouvez pas mettre à jour votre installation Joomla! en
 utilisant le composant de mise à jour, en raison de limitations au
